@@ -162,6 +162,6 @@ The opening scene is a literary invitation to imagine visiting the site, not a r
 
 *Human hands bind imagination into monuments*
 
-*Ancient structures preserve relationships beyond their mortal makers.*
+*Ancient structures preserve enduring relationships beyond their mortal makers.*
 
 .dlw
