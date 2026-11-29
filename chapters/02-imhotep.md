@@ -156,4 +156,12 @@ Our next chapter travels from Egypt to Mesopotamia, from the architecture of sto
 
 The opening scene is a literary invitation to imagine visiting the site, not a reconstructed event from Imhotep's life. The mnemonic cosmology is speculative; historical dates and material evidence are kept separate from it.
 
+## Seed poem · 3 / 6 / 9
+
+*Stone remembers form*
+
+*Human hands bind imagination into monuments*
+
+*Ancient structures preserve relationships beyond their mortal makers.*
+
 .dlw
