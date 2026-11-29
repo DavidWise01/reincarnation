@@ -42,4 +42,12 @@ The purpose is not to make history obey a cipher. It is to see what the cipher c
 
 *The glass retains. The toroid renews. MYTHOS witnesses what remains.*
 
+## Seed poem · 3 / 6 / 9
+
+*Memory carries possibility*
+
+*Living minds inherit what history preserves*
+
+*Through every transformation the ancestral record remains open.*
+
 .dlw
