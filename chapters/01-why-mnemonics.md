@@ -48,6 +48,6 @@ The purpose is not to make history obey a cipher. It is to see what the cipher c
 
 *Living minds inherit what history preserves*
 
-*Through every transformation the ancestral record remains open.*
+*Through every transformation the ancestral record remains forever open.*
 
 .dlw
