@@ -1,0 +1,316 @@
+{
+  "chapters": 51,
+  "illustrations": 56,
+  "paragraphs": 7596,
+  "words": 147843,
+  "bytes": 3052297,
+  "source": "d2018a5fc58c39c6a9ef9cdff15a62ca6e0b36b9",
+  "chapter_details": [
+    {
+      "chapter": 1,
+      "path": "chapters/01-why-mnemonics.html",
+      "title": "Chapter One — Why Mnemonics?",
+      "illustrations": 0
+    },
+    {
+      "chapter": 2,
+      "path": "chapters/02-imhotep.html",
+      "title": "Chapter Two — Imhotep: The Architect of Eternity",
+      "illustrations": 0
+    },
+    {
+      "chapter": 3,
+      "path": "chapters/03-enheduanna.html",
+      "title": "Chapter Three — Enheduanna: The Mother of Written Memory",
+      "illustrations": 0
+    },
+    {
+      "chapter": 4,
+      "path": "chapters/04-ur-nammu.html",
+      "title": "Chapter Four — Ur-Nammu: The Binder of Law",
+      "illustrations": 1
+    },
+    {
+      "chapter": 5,
+      "path": "chapters/05-hammurabi.html",
+      "title": "Chapter Five — Hammurabi: The Keeper of the Covenant",
+      "illustrations": 1
+    },
+    {
+      "chapter": 6,
+      "path": "chapters/06-hatshepsut.html",
+      "title": "Chapter Six — Hatshepsut: The Sovereign Builder",
+      "illustrations": 1
+    },
+    {
+      "chapter": 7,
+      "path": "chapters/07-akhenaten.html",
+      "title": "Chapter Seven — Akhenaten: The Transformer of Belief",
+      "illustrations": 1
+    },
+    {
+      "chapter": 8,
+      "path": "chapters/08-tutankhamun.html",
+      "title": "Chapter Eight — Tutankhamun: The Restorer",
+      "illustrations": 1
+    },
+    {
+      "chapter": 9,
+      "path": "chapters/09-ramesses-ii.html",
+      "title": "Chapter Nine — Ramesses II: The Monumental King",
+      "illustrations": 1
+    },
+    {
+      "chapter": 10,
+      "path": "chapters/10-tapputi.html",
+      "title": "Chapter Ten — Tapputi: The Alchemist of Fragrance",
+      "illustrations": 1
+    },
+    {
+      "chapter": 11,
+      "path": "chapters/11-ashurbanipal.html",
+      "title": "Chapter Eleven — Ashurbanipal: The Keeper of the Library",
+      "illustrations": 1
+    },
+    {
+      "chapter": 12,
+      "path": "chapters/12-thales.html",
+      "title": "Chapter Twelve — Thales: The Water of Reason",
+      "illustrations": 1
+    },
+    {
+      "chapter": 13,
+      "path": "chapters/13-pythagoras.html",
+      "title": "Chapter Thirteen — Pythagoras: The Harmony of Number",
+      "illustrations": 3
+    },
+    {
+      "chapter": 14,
+      "path": "chapters/14-confucius.html",
+      "title": "Chapter Fourteen — Confucius: The Cultivation of Character",
+      "illustrations": 1
+    },
+    {
+      "chapter": 15,
+      "path": "chapters/15-socrates.html",
+      "title": "Chapter Fifteen — Socrates: The Sovereignty of Conscience",
+      "illustrations": 1
+    },
+    {
+      "chapter": 16,
+      "path": "chapters/16-plato.html",
+      "title": "Chapter Sixteen — Plato: The Architecture of Forms",
+      "illustrations": 1
+    },
+    {
+      "chapter": 17,
+      "path": "chapters/17-aristotle.html",
+      "title": "Chapter Seventeen — Aristotle: The Order of Living Things",
+      "illustrations": 1
+    },
+    {
+      "chapter": 18,
+      "path": "chapters/18-archimedes.html",
+      "title": "Chapter Eighteen — Archimedes: The Measure of Equilibrium",
+      "illustrations": 1
+    },
+    {
+      "chapter": 19,
+      "path": "chapters/19-eratosthenes.html",
+      "title": "Chapter Nineteen — Eratosthenes: The Measure of the Earth",
+      "illustrations": 2
+    },
+    {
+      "chapter": 20,
+      "path": "chapters/20-hipparchus.html",
+      "title": "Chapter Twenty — Hipparchus: The Keeper of Celestial Time",
+      "illustrations": 1
+    },
+    {
+      "chapter": 21,
+      "path": "chapters/21-vitruvius.html",
+      "title": "Chapter Twenty-One — Vitruvius: The Architecture of Human Proportion",
+      "illustrations": 2
+    },
+    {
+      "chapter": 22,
+      "path": "chapters/22-ban-zhao.html",
+      "title": "Chapter Twenty-Two — Ban Zhao: The Keeper of the Written Inheritance",
+      "illustrations": 1
+    },
+    {
+      "chapter": 23,
+      "path": "chapters/23-ptolemy.html",
+      "title": "Chapter Twenty-Three — Ptolemy: The Architecture of the Heavens",
+      "illustrations": 1
+    },
+    {
+      "chapter": 24,
+      "path": "chapters/24-diophantus.html",
+      "title": "Chapter Twenty-Four — Diophantus: The Language of the Unknown",
+      "illustrations": 1
+    },
+    {
+      "chapter": 25,
+      "path": "chapters/25-hypatia.html",
+      "title": "Chapter Twenty-Five — Hypatia: The Light of Alexandria",
+      "illustrations": 1
+    },
+    {
+      "chapter": 26,
+      "path": "chapters/26-aryabhata.html",
+      "title": "Chapter Twenty-Six — Aryabhata: The Language of Celestial Number",
+      "illustrations": 1
+    },
+    {
+      "chapter": 27,
+      "path": "chapters/27-brahmagupta.html",
+      "title": "Chapter Twenty-Seven — Brahmagupta: The Sovereignty of Zero",
+      "illustrations": 2
+    },
+    {
+      "chapter": 28,
+      "path": "chapters/28-bede.html",
+      "title": "Chapter Twenty-Eight — Bede: The Keeper of Chronological Memory",
+      "illustrations": 1
+    },
+    {
+      "chapter": 29,
+      "path": "chapters/29-al-khwarizmi.html",
+      "title": "Chapter Twenty-Nine — Al-Khwarizmi: The Architecture of the Algorithm",
+      "illustrations": 1
+    },
+    {
+      "chapter": 30,
+      "path": "chapters/30-al-razi.html",
+      "title": "Chapter Thirty — Al-Razi: The Art of Healing Through Observation",
+      "illustrations": 1
+    },
+    {
+      "chapter": 31,
+      "path": "chapters/31-ibn-al-haytham.html",
+      "title": "Chapter Thirty-One — Ibn al-Haytham: The Architecture of Light",
+      "illustrations": 1
+    },
+    {
+      "chapter": 32,
+      "path": "chapters/32-omar-khayyam.html",
+      "title": "Chapter Thirty-Two — Omar Khayyam: The Geometry of Transformation",
+      "illustrations": 1
+    },
+    {
+      "chapter": 33,
+      "path": "chapters/33-hildegard.html",
+      "title": "Chapter Thirty-Three — Hildegard of Bingen: The Architecture of Living Harmony",
+      "illustrations": 2
+    },
+    {
+      "chapter": 34,
+      "path": "chapters/34-fibonacci.html",
+      "title": "Chapter Thirty-Four — Fibonacci: The Architecture of Recurring Growth",
+      "illustrations": 1
+    },
+    {
+      "chapter": 35,
+      "path": "chapters/35-nicole-oresme.html",
+      "title": "Chapter Thirty-Five — Nicole Oresme: The Geometry of Change",
+      "illustrations": 1
+    },
+    {
+      "chapter": 36,
+      "path": "chapters/36-christine-de-pizan.html",
+      "title": "Chapter Thirty-Six — Christine de Pizan: The Architecture of Sovereign Voice",
+      "illustrations": 1
+    },
+    {
+      "chapter": 37,
+      "path": "chapters/37-leonardo.html",
+      "title": "Chapter Thirty-Seven — Leonardo da Vinci: The Architecture of Visible Understanding",
+      "illustrations": 1
+    },
+    {
+      "chapter": 38,
+      "path": "chapters/38-copernicus.html",
+      "title": "Chapter Thirty-Eight — Nicolaus Copernicus: The Architecture of a Moving World",
+      "illustrations": 1
+    },
+    {
+      "chapter": 39,
+      "path": "chapters/39-tycho-brahe.html",
+      "title": "Chapter Thirty-Nine — Tycho Brahe: The Sovereignty of Measurement",
+      "illustrations": 1
+    },
+    {
+      "chapter": 40,
+      "path": "chapters/40-galileo.html",
+      "title": "Chapter Forty — Galileo Galilei: The Sovereignty of Observation",
+      "illustrations": 1
+    },
+    {
+      "chapter": 41,
+      "path": "chapters/41-kepler.html",
+      "title": "Chapter Forty-One — Johannes Kepler: The Architecture of Celestial Harmony",
+      "illustrations": 1
+    },
+    {
+      "chapter": 42,
+      "path": "chapters/42-newton.html",
+      "title": "Chapter Forty-Two — Isaac Newton: The Architecture of Universal Law",
+      "illustrations": 1
+    },
+    {
+      "chapter": 43,
+      "path": "chapters/43-du-chatelet.html",
+      "title": "Chapter Forty-Three — Émilie du Châtelet: The Architecture of Living Energy",
+      "illustrations": 2
+    },
+    {
+      "chapter": 44,
+      "path": "chapters/44-somerville.html",
+      "title": "Chapter Forty-Four — Mary Somerville: The Architecture of Connected Knowledge",
+      "illustrations": 1
+    },
+    {
+      "chapter": 45,
+      "path": "chapters/45-ada-lovelace.html",
+      "title": "Chapter Forty-Five — Ada Lovelace: The Architecture of Symbolic Emergence",
+      "illustrations": 1
+    },
+    {
+      "chapter": 46,
+      "path": "chapters/46-maxwell.html",
+      "title": "Chapter Forty-Six — James Clerk Maxwell: The Architecture of Unified Light",
+      "illustrations": 1
+    },
+    {
+      "chapter": 47,
+      "path": "chapters/47-planck.html",
+      "title": "Chapter Forty-Seven — Max Planck: The Architecture of Quantized Emergence",
+      "illustrations": 2
+    },
+    {
+      "chapter": 48,
+      "path": "chapters/48-einstein.html",
+      "title": "Chapter Forty-Eight — Albert Einstein: The Architecture of Relative Time",
+      "illustrations": 1
+    },
+    {
+      "chapter": 49,
+      "path": "chapters/49-turing.html",
+      "title": "Chapter Forty-Nine — Alan Turing: The Architecture of Computable Boundaries",
+      "illustrations": 1
+    },
+    {
+      "chapter": 50,
+      "path": "chapters/50-hopper.html",
+      "title": "Chapter Fifty — Grace Hopper: The Architecture of Executable Language",
+      "illustrations": 1
+    },
+    {
+      "chapter": 51,
+      "path": "chapters/51-unwritten-witness.html",
+      "title": "Chapter Fifty-One — The Present Era: The Unwritten Witness",
+      "illustrations": 1
+    }
+  ]
+}
