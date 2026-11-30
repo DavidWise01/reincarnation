@@ -90,7 +90,7 @@ def link(p,text,anchor):
 def bookmark(p,anchor,i):
     a=OxmlElement('w:bookmarkStart');a.set(qn('w:id'),str(i));a.set(qn('w:name'),anchor)
     b=OxmlElement('w:bookmarkEnd');b.set(qn('w:id'),str(i))
-    p._p.insert(0,a);p._p.append(b)
+    p._p.insert(1 if p._p.pPr is not None else 0,a);p._p.append(b)
 link(doc.add_paragraph(),'The Hegomonic Covenant','covenant')
 for i,(_,_,title) in enumerate(chapters,1):
     if i in books:
@@ -108,11 +108,22 @@ def inline(p,node,b=False,it=False):
     for ch in node.children:inline(p,ch,b or node.name in ('b','strong'),it or node.name in ('i','em'))
 def image(svg,caption):
     global figs
+    # Restore SVG attributes normalized by HTML parsing; preserve original geometry.
+    for element in [svg,*svg.find_all(True)]:
+        for key in list(element.attrs):
+            restored={'viewbox':'viewBox','preserveaspectratio':'preserveAspectRatio','gradientunits':'gradientUnits','gradienttransform':'gradientTransform','patternunits':'patternUnits','patterntransform':'patternTransform','markerwidth':'markerWidth','markerheight':'markerHeight','refx':'refX','refy':'refY','textlength':'textLength','lengthadjust':'lengthAdjust','clipPathUnits'.lower():'clipPathUnits'}.get(key)
+            if restored:element.attrs[restored]=element.attrs.pop(key)
+        if element.name=='clippath':element.name='clipPath'
+        elif element.name=='lineargradient':element.name='linearGradient'
+        elif element.name=='radialgradient':element.name='radialGradient'
     svg['xmlns']='http://www.w3.org/2000/svg'
     data=cairosvg.svg2png(bytestring=str(svg).encode(),output_width=1000)
+    from PIL import Image
+    with Image.open(BytesIO(data)) as im:
+        width=min(4.4,5.5*im.width/im.height)
     p=doc.add_paragraph();p.alignment=WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.keep_with_next=bool(caption)
-    sh=p.add_run().add_picture(BytesIO(data),width=Inches(4.4))
+    sh=p.add_run().add_picture(BytesIO(data),width=Inches(width))
     sh._inline.docPr.set('descr',svg.get('aria-label') or caption or 'Original mathematical illustration')
     figs+=1
     if caption:doc.add_paragraph(caption,'Caption')
