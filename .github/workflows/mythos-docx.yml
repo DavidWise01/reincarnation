@@ -1,0 +1,38 @@
+name: MYTHOS Word manuscript
+on:
+  push:
+    paths:
+      - '.github/workflows/mythos-docx.yml'
+      - 'scripts/build_mythos_docx.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install publishing dependencies
+        run: |
+          pip install python-docx beautifulsoup4 cairosvg
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer poppler-utils fonts-liberation
+      - name: Build and validate Word manuscript
+        run: python scripts/build_mythos_docx.py
+      - name: Render and check page count
+        run: |
+          mkdir -p /tmp/mythos-render
+          libreoffice -env:UserInstallation=file:///tmp/mythos-lo --headless --convert-to pdf --outdir /tmp/mythos-render publication/MYTHOS-The-Book-of-Fifty.docx
+          pdfinfo /tmp/mythos-render/MYTHOS-The-Book-of-Fifty.pdf
+          pdftoppm -f 1 -l 1 -scale-to 1200 -png /tmp/mythos-render/MYTHOS-The-Book-of-Fifty.pdf /tmp/mythos-render/cover
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MYTHOS-Word-manuscript
+          path: publication/
+      - name: Publish Word file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publication/MYTHOS-The-Book-of-Fifty.docx publication/MYTHOS-docx-build.json
+          git diff --cached --quiet || git commit -m "Publish MYTHOS Word manuscript"
+          git push
