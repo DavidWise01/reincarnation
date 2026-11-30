@@ -26,21 +26,21 @@ styles=doc.styles
 normal=styles['Normal']
 normal.font.name='Georgia'
 normal.font.size=Pt(11)
-normal.font.color.rgb=RGBColor.from_hex('262626')
+normal.font.color.rgb=RGBColor.from_string('262626')
 normal.paragraph_format.line_spacing=1.15
 normal.paragraph_format.space_after=Pt(6)
 for name,size in [('Title',32),('Heading 1',22),('Heading 2',15),('Heading 3',12)]:
     s=styles[name]
     s.font.name='Georgia'
     s.font.size=Pt(size)
-    s.font.color.rgb=RGBColor.from_hex('594422')
+    s.font.color.rgb=RGBColor.from_string('594422')
     s.paragraph_format.keep_with_next=True
     s.paragraph_format.space_before=Pt(14)
     s.paragraph_format.space_after=Pt(8)
 styles['Caption'].font.name='Georgia'
 styles['Caption'].font.size=Pt(9)
 styles['Caption'].font.italic=True
-styles['Caption'].font.color.rgb=RGBColor.from_hex('594422')
+styles['Caption'].font.color.rgb=RGBColor.from_string('594422')
 styles['Caption'].paragraph_format.keep_with_next=False
 for name in ('List Bullet','List Number'):
     styles[name].font.name='Georgia'
@@ -48,7 +48,7 @@ for name in ('List Bullet','List Number'):
 h=sec.header.paragraphs[0]
 h.alignment=WD_ALIGN_PARAGRAPH.CENTER
 rr=h.add_run('M Y T H O S   /   H E G O M O N')
-rr.font.name='Georgia';rr.font.size=Pt(8);rr.font.color.rgb=RGBColor.from_hex('786C5D')
+rr.font.name='Georgia';rr.font.size=Pt(8);rr.font.color.rgb=RGBColor.from_string('786C5D')
 f=sec.footer.paragraphs[0]
 f.alignment=WD_ALIGN_PARAGRAPH.CENTER
 field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE');f._p.append(field)
